@@ -153,6 +153,11 @@ CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14.
 
 The PyPI JSON endpoint for `churn-lab` (https://pypi.org/pypi/churn-lab/json) returned 404 Not Found when checked on 2026-12-05, so the distribution name is `churn-lab`. Nothing has been published.
 
+## Related projects
+
+- [cohort-lab](https://github.com/chasebuilds/cohort-lab): customer retention cohorts and CLV
+- [ab-stats](https://github.com/chasebuilds/ab-stats): A/B test planning and analysis
+
 ## License
 
 MIT, copyright chasebuilds. See [LICENSE](LICENSE).
