@@ -157,6 +157,7 @@ The PyPI JSON endpoint for `churn-lab` (https://pypi.org/pypi/churn-lab/json) re
 
 - [cohort-lab](https://github.com/chasebuilds/cohort-lab): customer retention cohorts and CLV
 - [ab-stats](https://github.com/chasebuilds/ab-stats): A/B test planning and analysis
+- [nps-text](https://github.com/chasebuilds/nps-text): NPS and survey comment analyzer
 
 ## License
 
